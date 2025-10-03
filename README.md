@@ -1,1 +1,3 @@
 # Library-Fine--Algo
+
+This problem where given two dates—one for the actual return date and one for the expected return date—the goal is to calculate the library fine based on how late the book is returned. The main function reads the two dates from input, parsing and trimming whitespace using helper functions ltrim, rtrim, and split, then converts the string inputs into integers representing day, month, and year. These values are passed to the libraryFine function (which is currently unimplemented) that will compute the fine according to the problem's rules. Finally, the calculated fine is written to an output file.
